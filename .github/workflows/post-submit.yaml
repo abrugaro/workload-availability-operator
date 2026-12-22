@@ -3,7 +3,6 @@ on:
   push:
     branches:
       - main
-      - 'release-*'
       - 'medik8s-*'
     tags:
       - '**'
